@@ -34,5 +34,6 @@ int main(void){
         printf("Je suis le processus %d %s",getpid(),(time(&t),ctime(&t)));
         sleep(1);
     }
+    return 0;
 
 }
